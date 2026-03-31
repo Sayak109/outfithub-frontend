@@ -1,0 +1,23 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /admin
+Disallow: /seller
+Disallow: /address
+Disallow: /approval
+Disallow: /cart
+Disallow: /demo-payment
+Disallow: /live
+Disallow: /notifications
+Disallow: /orders
+Disallow: /profile
+Disallow: /seller-registration
+
+# Host
+Host: https://www.yumdut.com
+
+# Sitemaps
+Sitemap: https://www.yumdut.com/sitemap.xml

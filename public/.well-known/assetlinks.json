@@ -1,0 +1,28 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls",
+            "delegate_permission/common.get_login_creds"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.yumdutapp",
+            "sha256_cert_fingerprints": [
+                "B4:74:64:90:F6:5B:02:6D:D5:CE:2B:F8:DA:90:E4:39:AD:A6:E0:32:D2:3D:E6:26:DB:AB:CB:12:A6:98:42:67"
+            ]
+        }
+    },
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls",
+            "delegate_permission/common.get_login_creds"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.yumdut",
+            "sha256_cert_fingerprints": [
+                "67:9D:ED:82:EF:32:59:96:E5:73:6A:E0:1B:A9:DA:95:CE:51:43:91:4F:C0:BC:CE:DC:6B:A4:BC:9A:4C:81:3A"
+            ]
+        }
+    }
+]

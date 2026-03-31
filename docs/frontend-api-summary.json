@@ -1,0 +1,224 @@
+[
+    {
+        "Endpoint":  "/auth/logout",
+        "Calls":  3,
+        "Verbs":  "POST",
+        "References":  "src\\contexts\\AdminAuthContext.tsx:127; src\\contexts\\ClientAuthContext.tsx:197; src\\lib\\api.ts:41"
+    },
+    {
+        "Endpoint":  "/blocked-keywords",
+        "Calls":  3,
+        "Verbs":  "POST,PUT",
+        "References":  "src\\app\\admin\\blocked-keywords\\page.tsx:157; src\\app\\admin\\blocked-keywords\\page.tsx:50; src\\hooks\\useBlockedKeywords.ts:13"
+    },
+    {
+        "Endpoint":  "/users/me",
+        "Calls":  6,
+        "Verbs":  "GET",
+        "References":  "src\\contexts\\AdminAuthContext.tsx:105; src\\contexts\\AdminAuthContext.tsx:70; src\\contexts\\ClientAuthContext.tsx:130; src\\contexts\\ClientAuthContext.tsx:162; src\\contexts\\ClientAuthContext.tsx:181; src\\contexts\\ClientAuthContext.tsx:77"
+    },
+    {
+        "Endpoint":  "/auth/signin",
+        "Calls":  3,
+        "Verbs":  "POST",
+        "References":  "src\\contexts\\AdminAuthContext.tsx:104; src\\contexts\\ClientAuthContext.tsx:129; src\\contexts\\ClientAuthContext.tsx:159"
+    },
+    {
+        "Endpoint":  "/users/profile",
+        "Calls":  2,
+        "Verbs":  "PATCH",
+        "References":  "src\\app\\admin\\profile\\page.tsx:224; src\\contexts\\ClientAuthContext.tsx:160"
+    },
+    {
+        "Endpoint":  "/auth/signup",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\contexts\\ClientAuthContext.tsx:180"
+    },
+    {
+        "Endpoint":  "/auth/forgot-password",
+        "Calls":  2,
+        "Verbs":  "POST",
+        "References":  "src\\contexts\\AdminAuthContext.tsx:138; src\\contexts\\ClientAuthContext.tsx:216"
+    },
+    {
+        "Endpoint":  "/auth/reset-password",
+        "Calls":  2,
+        "Verbs":  "POST",
+        "References":  "src\\app\\admin\\forgot-password\\page.tsx:97; src\\app\\forgot-password\\page.tsx:120"
+    },
+    {
+        "Endpoint":  "/categories",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\components\\SubcatgoryListingPage\\SubcategoryListingPageComponent.tsx:79"
+    },
+    {
+        "Endpoint":  "/admin-settings",
+        "Calls":  13,
+        "Verbs":  "POST,PUT",
+        "References":  "src\\app\\admin\\settings\\app-settings\\page.tsx:126; src\\app\\admin\\settings\\app-settings\\page.tsx:61; src\\app\\admin\\settings\\delivery-settings\\page.tsx:23; src\\app\\admin\\settings\\delivery-settings\\page.tsx:72; src\\app\\admin\\settings\\general-settings\\page.tsx:31; src\\app\\admin\\settings\\general-settings\\page.tsx:93; src\\app\\admin\\settings\\payment-settings\\page.tsx:21; src\\app\\admin\\settings\\payment-settings\\page.tsx:69; src\\app\\admin\\settings\\seo-settings\\page.tsx:33; src\\app\\admin\\settings\\seo-settings\\page.tsx:89; src\\components\\clientComponents\\ClientFooter\\ClientFooter.tsx:71; src\\components\\clientComponents\\PendingPageComponent\\PendingPageComponent.tsx:38; src\\components\\DownlaodApp\\DownloadApp.tsx:33"
+    },
+    {
+        "Endpoint":  "/wallet/admin",
+        "Calls":  5,
+        "Verbs":  "PUT",
+        "References":  "src\\app\\admin\\dashboard\\page.tsx:106; src\\app\\admin\\dashboard\\page.tsx:108; src\\app\\admin\\payout-management\\page.tsx:146; src\\app\\admin\\wallet\\page.tsx:39; src\\app\\admin\\wallet\\page.tsx:41"
+    },
+    {
+        "Endpoint":  "/seller/store-front",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\app\\seller\\store-front\\page.tsx:542"
+    },
+    {
+        "Endpoint":  "/seller/attributes",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\app\\seller\\create-product\\page.tsx:247"
+    },
+    {
+        "Endpoint":  "/seller/categories",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\app\\seller\\create-product\\page.tsx:416"
+    },
+    {
+        "Endpoint":  "/wallet/seller",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\app\\seller\\my-wallet\\page.tsx:76"
+    },
+    {
+        "Endpoint":  "/admin/user",
+        "Calls":  2,
+        "Verbs":  "POST",
+        "References":  "src\\app\\admin\\seller\\[id]\\page.tsx:526; src\\components\\adminComponents\\UserFormDetailsComponent.tsx:161"
+    },
+    {
+        "Endpoint":  "/faq",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\app\\admin\\faqs\\[id]\\page.tsx:216"
+    },
+    {
+        "Endpoint":  "/faq/module",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\app\\admin\\faqs\\page.tsx:209"
+    },
+    {
+        "Endpoint":  "/dashboard/total",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\app\\admin\\dashboard\\page.tsx:67"
+    },
+    {
+        "Endpoint":  "/dashboard/top",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\app\\admin\\dashboard\\page.tsx:72"
+    },
+    {
+        "Endpoint":  "/dashboard/users-graph",
+        "Calls":  1,
+        "Verbs":  "PUT",
+        "References":  "src\\app\\admin\\dashboard\\page.tsx:139"
+    },
+    {
+        "Endpoint":  "/search",
+        "Calls":  1,
+        "Verbs":  "PUT",
+        "References":  "src\\components\\clientComponents\\searchComponent\\SearchPage.tsx:144"
+    },
+    {
+        "Endpoint":  "/search/popular-searches",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\components\\clientComponents\\searchComponent\\SearchPage.tsx:277"
+    },
+    {
+        "Endpoint":  "/search/recent-searches",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\components\\clientComponents\\searchComponent\\SearchPage.tsx:288"
+    },
+    {
+        "Endpoint":  "/menu/type",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\components\\adminComponents\\MenuComponent.tsx:173"
+    },
+    {
+        "Endpoint":  "/coupon",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\app\\admin\\coupon\\page.tsx:217"
+    },
+    {
+        "Endpoint":  "/attributes",
+        "Calls":  3,
+        "Verbs":  "POST,PUT",
+        "References":  "src\\app\\admin\\attributes\\page.tsx:260; src\\app\\admin\\attributes\\page.tsx:65; src\\app\\admin\\products\\create-product\\page.tsx:288"
+    },
+    {
+        "Endpoint":  "/orders/get-seller-return-percentage",
+        "Calls":  1,
+        "Verbs":  "PUT",
+        "References":  "src\\app\\admin\\return-orders-percentage\\page.tsx:41"
+    },
+    {
+        "Endpoint":  "/orders/get-return-orders",
+        "Calls":  1,
+        "Verbs":  "PUT",
+        "References":  "src\\app\\admin\\return-orders\\page.tsx:76"
+    },
+    {
+        "Endpoint":  "/product",
+        "Calls":  2,
+        "Verbs":  "PUT",
+        "References":  "src\\app\\admin\\product-request\\page.tsx:66; src\\app\\admin\\products\\page.tsx:77"
+    },
+    {
+        "Endpoint":  "/page",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\app\\admin\\pages\\addedit\\page.tsx:436"
+    },
+    {
+        "Endpoint":  "/menu",
+        "Calls":  1,
+        "Verbs":  "POST",
+        "References":  "src\\app\\admin\\pages\\addedit\\page.tsx:445"
+    },
+    {
+        "Endpoint":  "/customer/reels",
+        "Calls":  2,
+        "Verbs":  "PUT",
+        "References":  "src\\components\\clientComponents\\ReelsView\\ReelsView.tsx:24; src\\components\\clientComponents\\ReelsView\\ReelsView2.tsx:261"
+    },
+    {
+        "Endpoint":  "/category",
+        "Calls":  3,
+        "Verbs":  "POST,PUT",
+        "References":  "src\\app\\admin\\products\\create-product\\page.tsx:496; src\\components\\adminComponents\\CAtegoryComponent.tsx:426; src\\components\\adminComponents\\CAtegoryComponent.tsx:580"
+    },
+    {
+        "Endpoint":  "/admin/sellers",
+        "Calls":  1,
+        "Verbs":  "GET",
+        "References":  "src\\app\\admin\\products\\create-product\\page.tsx:447"
+    },
+    {
+        "Endpoint":  "/customer/live",
+        "Calls":  1,
+        "Verbs":  "PUT",
+        "References":  "src\\components\\clientComponents\\ClientStories\\page.tsx:21"
+    },
+    {
+        "Endpoint":  "/notification/list",
+        "Calls":  2,
+        "Verbs":  "PUT",
+        "References":  "src\\app\\admin\\notification\\app-notification\\page.tsx:45; src\\app\\admin\\notification\\email-notification\\page.tsx:47"
+    }
+]

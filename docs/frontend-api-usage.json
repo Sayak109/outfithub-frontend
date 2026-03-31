@@ -1,0 +1,527 @@
+[
+    {
+        "File":  "src\\lib\\api.ts",
+        "Line":  41,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/logout",
+        "Snippet":  "await post(\u0027/auth/logout\u0027);"
+    },
+    {
+        "File":  "src\\hooks\\useBlockedKeywords.ts",
+        "Line":  13,
+        "Verb":  "PUT",
+        "Endpoint":  "/blocked-keywords",
+        "Snippet":  "const res = await put(\u0027/blocked-keywords\u0027, {"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  77,
+        "Verb":  "GET",
+        "Endpoint":  "/users/me",
+        "Snippet":  "const res = await get(\u0027/users/me\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  129,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/signin",
+        "Snippet":  "const res = await post(\u0027/auth/signin\u0027, payload);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  130,
+        "Verb":  "GET",
+        "Endpoint":  "/users/me",
+        "Snippet":  "const userRes = await get(\u0027/users/me\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  159,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/signin",
+        "Snippet":  "const res = await post(\u0027/auth/signin\u0027, payload);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  160,
+        "Verb":  "PATCH",
+        "Endpoint":  "/users/profile",
+        "Snippet":  "const profileUpdateRes = await patch(\u0027/users/profile\u0027, formData);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  162,
+        "Verb":  "GET",
+        "Endpoint":  "/users/me",
+        "Snippet":  "const userRes = await get(\u0027/users/me\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  180,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/signup",
+        "Snippet":  "const res = await post(\u0027/auth/signup\u0027, payload);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  181,
+        "Verb":  "GET",
+        "Endpoint":  "/users/me",
+        "Snippet":  "const userRes = await get(\u0027/users/me\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  197,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/logout",
+        "Snippet":  "const res = await post(\u0027/auth/logout\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\ClientAuthContext.tsx",
+        "Line":  216,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/forgot-password",
+        "Snippet":  "await post(\u0027/auth/forgot-password\u0027, { email, is_mobile: false });"
+    },
+    {
+        "File":  "src\\contexts\\AdminAuthContext.tsx",
+        "Line":  70,
+        "Verb":  "GET",
+        "Endpoint":  "/users/me",
+        "Snippet":  "const res = await get(\u0027/users/me\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\AdminAuthContext.tsx",
+        "Line":  104,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/signin",
+        "Snippet":  "const res = await post(\u0027/auth/signin\u0027, payload);"
+    },
+    {
+        "File":  "src\\contexts\\AdminAuthContext.tsx",
+        "Line":  105,
+        "Verb":  "GET",
+        "Endpoint":  "/users/me",
+        "Snippet":  "const userRes = await get(\u0027/users/me\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\AdminAuthContext.tsx",
+        "Line":  127,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/logout",
+        "Snippet":  "await post(\u0027/auth/logout\u0027);"
+    },
+    {
+        "File":  "src\\contexts\\AdminAuthContext.tsx",
+        "Line":  138,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/forgot-password",
+        "Snippet":  "await post(\u0027/auth/forgot-password\u0027, { email, is_mobile: false });"
+    },
+    {
+        "File":  "src\\app\\forgot-password\\page.tsx",
+        "Line":  120,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/reset-password",
+        "Snippet":  "const res = await post(\u0027/auth/reset-password\u0027, payload, {"
+    },
+    {
+        "File":  "src\\components\\SubcatgoryListingPage\\SubcategoryListingPageComponent.tsx",
+        "Line":  79,
+        "Verb":  "GET",
+        "Endpoint":  "/categories",
+        "Snippet":  "const res = await get(\u0027/categories\u0027);"
+    },
+    {
+        "File":  "src\\components\\DownlaodApp\\DownloadApp.tsx",
+        "Line":  33,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\app\\admin\\wallet\\page.tsx",
+        "Line":  39,
+        "Verb":  "PUT",
+        "Endpoint":  "/wallet/admin",
+        "Snippet":  "res = await put(\u0027/wallet/admin\u0027, range);"
+    },
+    {
+        "File":  "src\\app\\admin\\wallet\\page.tsx",
+        "Line":  41,
+        "Verb":  "PUT",
+        "Endpoint":  "/wallet/admin",
+        "Snippet":  "res = await put(\u0027/wallet/admin\u0027);"
+    },
+    {
+        "File":  "src\\app\\seller\\store-front\\page.tsx",
+        "Line":  542,
+        "Verb":  "POST",
+        "Endpoint":  "/seller/store-front",
+        "Snippet":  "const response = await post(\u0027/seller/store-front\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\seo-settings\\page.tsx",
+        "Line":  33,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\seo-settings\\page.tsx",
+        "Line":  89,
+        "Verb":  "POST",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await post(\u0027/admin-settings\u0027, { data: payload })"
+    },
+    {
+        "File":  "src\\app\\seller\\create-product\\page.tsx",
+        "Line":  247,
+        "Verb":  "GET",
+        "Endpoint":  "/seller/attributes",
+        "Snippet":  "const res = await get(\u0027/seller/attributes\u0027);"
+    },
+    {
+        "File":  "src\\app\\seller\\create-product\\page.tsx",
+        "Line":  416,
+        "Verb":  "GET",
+        "Endpoint":  "/seller/categories",
+        "Snippet":  "const res = await get(\u0027/seller/categories\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\payment-settings\\page.tsx",
+        "Line":  21,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\payment-settings\\page.tsx",
+        "Line":  69,
+        "Verb":  "POST",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await post(\u0027/admin-settings\u0027, { data: payload })"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\general-settings\\page.tsx",
+        "Line":  31,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\general-settings\\page.tsx",
+        "Line":  93,
+        "Verb":  "POST",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await post(\u0027/admin-settings\u0027, { data: payload })"
+    },
+    {
+        "File":  "src\\app\\admin\\forgot-password\\page.tsx",
+        "Line":  97,
+        "Verb":  "POST",
+        "Endpoint":  "/auth/reset-password",
+        "Snippet":  "const res = await post(\u0027/auth/reset-password\u0027, payload, {"
+    },
+    {
+        "File":  "src\\app\\seller\\my-wallet\\page.tsx",
+        "Line":  76,
+        "Verb":  "GET",
+        "Endpoint":  "/wallet/seller",
+        "Snippet":  "const res: any = await get(\u0027/wallet/seller\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\delivery-settings\\page.tsx",
+        "Line":  23,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\delivery-settings\\page.tsx",
+        "Line":  72,
+        "Verb":  "POST",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await post(\u0027/admin-settings\u0027, { data: payload })"
+    },
+    {
+        "File":  "src\\components\\adminComponents\\UserFormDetailsComponent.tsx",
+        "Line":  161,
+        "Verb":  "POST",
+        "Endpoint":  "/admin/user",
+        "Snippet":  "const res1 = await post(\u0027/admin/user\u0027, userPaylaod);"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\app-settings\\page.tsx",
+        "Line":  61,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\app\\admin\\settings\\app-settings\\page.tsx",
+        "Line":  126,
+        "Verb":  "POST",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await post(\u0027/admin-settings\u0027, { data: payload })"
+    },
+    {
+        "File":  "src\\app\\admin\\faqs\\[id]\\page.tsx",
+        "Line":  216,
+        "Verb":  "POST",
+        "Endpoint":  "/faq",
+        "Snippet":  "res = await post(\u0027/faq\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\faqs\\page.tsx",
+        "Line":  209,
+        "Verb":  "POST",
+        "Endpoint":  "/faq/module",
+        "Snippet":  "res = await post(\u0027/faq/module\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\dashboard\\page.tsx",
+        "Line":  67,
+        "Verb":  "GET",
+        "Endpoint":  "/dashboard/total",
+        "Snippet":  "const fetchTotal = await get(\u0027/dashboard/total\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\dashboard\\page.tsx",
+        "Line":  72,
+        "Verb":  "GET",
+        "Endpoint":  "/dashboard/top",
+        "Snippet":  "const fetchTop = await get(\u0027/dashboard/top\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\dashboard\\page.tsx",
+        "Line":  106,
+        "Verb":  "PUT",
+        "Endpoint":  "/wallet/admin",
+        "Snippet":  "res = await put(\u0027/wallet/admin\u0027, range);"
+    },
+    {
+        "File":  "src\\app\\admin\\dashboard\\page.tsx",
+        "Line":  108,
+        "Verb":  "PUT",
+        "Endpoint":  "/wallet/admin",
+        "Snippet":  "res = await put(\u0027/wallet/admin\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\dashboard\\page.tsx",
+        "Line":  139,
+        "Verb":  "PUT",
+        "Endpoint":  "/dashboard/users-graph",
+        "Snippet":  "const res = await put(\u0027/dashboard/users-graph\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\seller\\[id]\\page.tsx",
+        "Line":  526,
+        "Verb":  "POST",
+        "Endpoint":  "/admin/user",
+        "Snippet":  "const res = await post(\u0027/admin/user\u0027, userPayload);"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\searchComponent\\SearchPage.tsx",
+        "Line":  144,
+        "Verb":  "PUT",
+        "Endpoint":  "/search",
+        "Snippet":  "const res = await put(\u0027/search\u0027, payload);"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\searchComponent\\SearchPage.tsx",
+        "Line":  277,
+        "Verb":  "GET",
+        "Endpoint":  "/search/popular-searches",
+        "Snippet":  "const res = await get(\u0027/search/popular-searches\u0027);"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\searchComponent\\SearchPage.tsx",
+        "Line":  288,
+        "Verb":  "GET",
+        "Endpoint":  "/search/recent-searches",
+        "Snippet":  "const res = await get(\u0027/search/recent-searches\u0027);"
+    },
+    {
+        "File":  "src\\components\\adminComponents\\MenuComponent.tsx",
+        "Line":  173,
+        "Verb":  "POST",
+        "Endpoint":  "/menu/type",
+        "Snippet":  "await post(\u0027/menu/type\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\coupon\\page.tsx",
+        "Line":  217,
+        "Verb":  "POST",
+        "Endpoint":  "/coupon",
+        "Snippet":  "res = await post(\u0027/coupon\u0027, couponPayload);"
+    },
+    {
+        "File":  "src\\app\\admin\\attributes\\page.tsx",
+        "Line":  65,
+        "Verb":  "PUT",
+        "Endpoint":  "/attributes",
+        "Snippet":  "const res = await put(\u0027/attributes\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\attributes\\page.tsx",
+        "Line":  260,
+        "Verb":  "POST",
+        "Endpoint":  "/attributes",
+        "Snippet":  "const res = await post(\u0027/attributes\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\return-orders-percentage\\page.tsx",
+        "Line":  41,
+        "Verb":  "PUT",
+        "Endpoint":  "/orders/get-seller-return-percentage",
+        "Snippet":  "const res = await put(\u0027/orders/get-seller-return-percentage\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\blocked-keywords\\page.tsx",
+        "Line":  50,
+        "Verb":  "PUT",
+        "Endpoint":  "/blocked-keywords",
+        "Snippet":  "const res = await put(\u0027/blocked-keywords\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\blocked-keywords\\page.tsx",
+        "Line":  157,
+        "Verb":  "POST",
+        "Endpoint":  "/blocked-keywords",
+        "Snippet":  "const res = await post(\u0027/blocked-keywords\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\return-orders\\page.tsx",
+        "Line":  76,
+        "Verb":  "PUT",
+        "Endpoint":  "/orders/get-return-orders",
+        "Snippet":  "const res = await put(\u0027/orders/get-return-orders\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\payout-management\\page.tsx",
+        "Line":  146,
+        "Verb":  "PUT",
+        "Endpoint":  "/wallet/admin",
+        "Snippet":  "const res = await put(\u0027/wallet/admin\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\profile\\page.tsx",
+        "Line":  224,
+        "Verb":  "PATCH",
+        "Endpoint":  "/users/profile",
+        "Snippet":  "const res = await patch(\u0027/users/profile\u0027, formData, { headers: { \u0027Content-Type\u0027: \u0027multipart/form-data\u0027 } });"
+    },
+    {
+        "File":  "src\\app\\admin\\product-request\\page.tsx",
+        "Line":  66,
+        "Verb":  "PUT",
+        "Endpoint":  "/product",
+        "Snippet":  "const res = await put(\u0027/product\u0027, {"
+    },
+    {
+        "File":  "src\\app\\admin\\pages\\addedit\\page.tsx",
+        "Line":  436,
+        "Verb":  "POST",
+        "Endpoint":  "/page",
+        "Snippet":  "res = await post(\u0027/page\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\pages\\addedit\\page.tsx",
+        "Line":  445,
+        "Verb":  "POST",
+        "Endpoint":  "/menu",
+        "Snippet":  "await post(\u0027/menu\u0027, menuPayload);"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\ReelsView\\ReelsView2.tsx",
+        "Line":  261,
+        "Verb":  "PUT",
+        "Endpoint":  "/customer/reels",
+        "Snippet":  "const reels = await put(\u0027/customer/reels\u0027, payload);"
+    },
+    {
+        "File":  "src\\components\\adminComponents\\CAtegoryComponent.tsx",
+        "Line":  426,
+        "Verb":  "PUT",
+        "Endpoint":  "/category",
+        "Snippet":  "const res = await put(\u0027/category\u0027, { search: dropdownSearch });"
+    },
+    {
+        "File":  "src\\components\\adminComponents\\CAtegoryComponent.tsx",
+        "Line":  580,
+        "Verb":  "POST",
+        "Endpoint":  "/category",
+        "Snippet":  "await post(\u0027/category\u0027, formData, {"
+    },
+    {
+        "File":  "src\\app\\admin\\products\\page.tsx",
+        "Line":  77,
+        "Verb":  "PUT",
+        "Endpoint":  "/product",
+        "Snippet":  "const res = await put(\u0027/product\u0027, {"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\ReelsView\\ReelsView.tsx",
+        "Line":  24,
+        "Verb":  "PUT",
+        "Endpoint":  "/customer/reels",
+        "Snippet":  "const reels = await put(\u0027/customer/reels\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\products\\create-product\\page.tsx",
+        "Line":  288,
+        "Verb":  "PUT",
+        "Endpoint":  "/attributes",
+        "Snippet":  "const res = await put(\u0027/attributes\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\products\\create-product\\page.tsx",
+        "Line":  447,
+        "Verb":  "GET",
+        "Endpoint":  "/admin/sellers",
+        "Snippet":  "const res = await get(\u0027/admin/sellers\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\products\\create-product\\page.tsx",
+        "Line":  496,
+        "Verb":  "PUT",
+        "Endpoint":  "/category",
+        "Snippet":  "const res = await put(\u0027/category\u0027, { parent: true, status_id: 1, subcat_status_id: 1 });"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\ClientFooter\\ClientFooter.tsx",
+        "Line":  71,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\PendingPageComponent\\PendingPageComponent.tsx",
+        "Line":  38,
+        "Verb":  "PUT",
+        "Endpoint":  "/admin-settings",
+        "Snippet":  "const res = await put(\u0027/admin-settings\u0027)"
+    },
+    {
+        "File":  "src\\components\\clientComponents\\ClientStories\\page.tsx",
+        "Line":  21,
+        "Verb":  "PUT",
+        "Endpoint":  "/customer/live",
+        "Snippet":  "const res = await put(\u0027/customer/live\u0027);"
+    },
+    {
+        "File":  "src\\app\\admin\\notification\\app-notification\\page.tsx",
+        "Line":  45,
+        "Verb":  "PUT",
+        "Endpoint":  "/notification/list",
+        "Snippet":  "const res = await put(\u0027/notification/list\u0027, payload);"
+    },
+    {
+        "File":  "src\\app\\admin\\notification\\email-notification\\page.tsx",
+        "Line":  47,
+        "Verb":  "PUT",
+        "Endpoint":  "/notification/list",
+        "Snippet":  "const res = await put(\u0027/notification/list\u0027, payload);"
+    }
+]

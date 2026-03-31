@@ -1,0 +1,66 @@
+.input_container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+/* Input */
+.styled_input_bar {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 1em;
+    border: 1px solid var(--sk-border-color-light);
+    border-radius: 50px;
+    background-color: transparent;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+body.dark .styled_input_bar {
+    border: 1px solid var(--sk-border-color-dark);
+}
+
+/* Label */
+.input_label {
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    /* font-size: 13px; */
+    pointer-events: none;
+    background-color: var(--sk-background-color-light);
+    transition: all 0.3s ease;
+    padding: 0 0.25em;
+}
+
+body.dark .input_label {
+    background-color: var(--sk-background-color-dark);
+    color: var(--sk-text-color-dark);
+}
+
+/* Floating label */
+.styled_input_bar:focus+.input_label,
+.styled_input_bar:not(:placeholder-shown)+.input_label {
+    top: -8px;
+    left: 30px;
+    /* font-size: 0.75em; */
+    padding: 0 0.4em;
+    /* color: var(--sk-primary-color); */
+}
+
+/* Error styles */
+.error_input {
+    border-color: var(--sk-error-color) !important;
+}
+
+.error_label {
+    color: var(--sk-error-color);
+}
+
+.error_message {
+    color: var(--sk-error-color);
+    font-size: 0.75rem;
+    margin-top: 4px;
+    margin-left: 4px;
+}

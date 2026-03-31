@@ -1,0 +1,467 @@
+[
+    {
+        "Route":  "/[slug]",
+        "Area":  "public",
+        "File":  "src/app/[slug]/page.tsx"
+    },
+    {
+        "Route":  "/account-policy",
+        "Area":  "public",
+        "File":  "src/app/account-policy/page.tsx"
+    },
+    {
+        "Route":  "/address",
+        "Area":  "public",
+        "File":  "src/app/address/page.tsx"
+    },
+    {
+        "Route":  "/admin/attributes/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/attributes/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/attributes",
+        "Area":  "admin",
+        "File":  "src/app/admin/attributes/page.tsx"
+    },
+    {
+        "Route":  "/admin/blocked-keywords",
+        "Area":  "admin",
+        "File":  "src/app/admin/blocked-keywords/page.tsx"
+    },
+    {
+        "Route":  "/admin/buyer/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/buyer/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/buyer",
+        "Area":  "admin",
+        "File":  "src/app/admin/buyer/page.tsx"
+    },
+    {
+        "Route":  "/admin/categories/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/categories/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/categories",
+        "Area":  "admin",
+        "File":  "src/app/admin/categories/page.tsx"
+    },
+    {
+        "Route":  "/admin/coupon",
+        "Area":  "admin",
+        "File":  "src/app/admin/coupon/page.tsx"
+    },
+    {
+        "Route":  "/admin/dashboard",
+        "Area":  "admin",
+        "File":  "src/app/admin/dashboard/page.tsx"
+    },
+    {
+        "Route":  "/admin/faqs/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/faqs/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/faqs",
+        "Area":  "admin",
+        "File":  "src/app/admin/faqs/page.tsx"
+    },
+    {
+        "Route":  "/admin/forgot-password",
+        "Area":  "admin",
+        "File":  "src/app/admin/forgot-password/page.tsx"
+    },
+    {
+        "Route":  "/admin/live/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/live/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/live",
+        "Area":  "admin",
+        "File":  "src/app/admin/live/page.tsx"
+    },
+    {
+        "Route":  "/admin/login",
+        "Area":  "admin",
+        "File":  "src/app/admin/login/page.tsx"
+    },
+    {
+        "Route":  "/admin/log-report",
+        "Area":  "admin",
+        "File":  "src/app/admin/log-report/page.tsx"
+    },
+    {
+        "Route":  "/admin/menu/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/menu/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/menu",
+        "Area":  "admin",
+        "File":  "src/app/admin/menu/page.tsx"
+    },
+    {
+        "Route":  "/admin/notification/app-notification",
+        "Area":  "admin",
+        "File":  "src/app/admin/notification/app-notification/page.tsx"
+    },
+    {
+        "Route":  "/admin/notification/create-email-notification",
+        "Area":  "admin",
+        "File":  "src/app/admin/notification/create-email-notification/page.tsx"
+    },
+    {
+        "Route":  "/admin/notification/create-notification",
+        "Area":  "admin",
+        "File":  "src/app/admin/notification/create-notification/page.tsx"
+    },
+    {
+        "Route":  "/admin/notification/email-notification",
+        "Area":  "admin",
+        "File":  "src/app/admin/notification/email-notification/page.tsx"
+    },
+    {
+        "Route":  "/admin/notification",
+        "Area":  "admin",
+        "File":  "src/app/admin/notification/page.tsx"
+    },
+    {
+        "Route":  "/admin/operator/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/operator/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/operator",
+        "Area":  "admin",
+        "File":  "src/app/admin/operator/page.tsx"
+    },
+    {
+        "Route":  "/admin/order-return",
+        "Area":  "admin",
+        "File":  "src/app/admin/order-return/page.tsx"
+    },
+    {
+        "Route":  "/admin/orders/[orderdetails]",
+        "Area":  "admin",
+        "File":  "src/app/admin/orders/[orderdetails]/page.tsx"
+    },
+    {
+        "Route":  "/admin/orders",
+        "Area":  "admin",
+        "File":  "src/app/admin/orders/page.tsx"
+    },
+    {
+        "Route":  "/admin/pages/addedit",
+        "Area":  "admin",
+        "File":  "src/app/admin/pages/addedit/page.tsx"
+    },
+    {
+        "Route":  "/admin/pages",
+        "Area":  "admin",
+        "File":  "src/app/admin/pages/page.tsx"
+    },
+    {
+        "Route":  "/admin/payout-management",
+        "Area":  "admin",
+        "File":  "src/app/admin/payout-management/page.tsx"
+    },
+    {
+        "Route":  "/admin/product-request",
+        "Area":  "admin",
+        "File":  "src/app/admin/product-request/page.tsx"
+    },
+    {
+        "Route":  "/admin/product-review/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/product-review/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/product-review",
+        "Area":  "admin",
+        "File":  "src/app/admin/product-review/page.tsx"
+    },
+    {
+        "Route":  "/admin/products/create-product",
+        "Area":  "admin",
+        "File":  "src/app/admin/products/create-product/page.tsx"
+    },
+    {
+        "Route":  "/admin/products",
+        "Area":  "admin",
+        "File":  "src/app/admin/products/page.tsx"
+    },
+    {
+        "Route":  "/admin/profile",
+        "Area":  "admin",
+        "File":  "src/app/admin/profile/page.tsx"
+    },
+    {
+        "Route":  "/admin/reels/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/reels/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/reels",
+        "Area":  "admin",
+        "File":  "src/app/admin/reels/page.tsx"
+    },
+    {
+        "Route":  "/admin/return-orders",
+        "Area":  "admin",
+        "File":  "src/app/admin/return-orders/page.tsx"
+    },
+    {
+        "Route":  "/admin/return-orders-percentage",
+        "Area":  "admin",
+        "File":  "src/app/admin/return-orders-percentage/page.tsx"
+    },
+    {
+        "Route":  "/admin/seller/[id]",
+        "Area":  "admin",
+        "File":  "src/app/admin/seller/[id]/page.tsx"
+    },
+    {
+        "Route":  "/admin/seller",
+        "Area":  "admin",
+        "File":  "src/app/admin/seller/page.tsx"
+    },
+    {
+        "Route":  "/admin/settings/app-settings",
+        "Area":  "admin",
+        "File":  "src/app/admin/settings/app-settings/page.tsx"
+    },
+    {
+        "Route":  "/admin/settings/delivery-settings",
+        "Area":  "admin",
+        "File":  "src/app/admin/settings/delivery-settings/page.tsx"
+    },
+    {
+        "Route":  "/admin/settings/general-settings",
+        "Area":  "admin",
+        "File":  "src/app/admin/settings/general-settings/page.tsx"
+    },
+    {
+        "Route":  "/admin/settings",
+        "Area":  "admin",
+        "File":  "src/app/admin/settings/page.tsx"
+    },
+    {
+        "Route":  "/admin/settings/payment-settings",
+        "Area":  "admin",
+        "File":  "src/app/admin/settings/payment-settings/page.tsx"
+    },
+    {
+        "Route":  "/admin/settings/seo-settings",
+        "Area":  "admin",
+        "File":  "src/app/admin/settings/seo-settings/page.tsx"
+    },
+    {
+        "Route":  "/admin/user-account",
+        "Area":  "admin",
+        "File":  "src/app/admin/user-account/page.tsx"
+    },
+    {
+        "Route":  "/admin/wallet",
+        "Area":  "admin",
+        "File":  "src/app/admin/wallet/page.tsx"
+    },
+    {
+        "Route":  "/approval",
+        "Area":  "public",
+        "File":  "src/app/approval/page.tsx"
+    },
+    {
+        "Route":  "/cart",
+        "Area":  "public",
+        "File":  "src/app/cart/page.tsx"
+    },
+    {
+        "Route":  "/contact-us",
+        "Area":  "public",
+        "File":  "src/app/contact-us/page.tsx"
+    },
+    {
+        "Route":  "/demo-payment",
+        "Area":  "public",
+        "File":  "src/app/demo-payment/page.tsx"
+    },
+    {
+        "Route":  "/download-app",
+        "Area":  "public",
+        "File":  "src/app/download-app/page.tsx"
+    },
+    {
+        "Route":  "/downloadapp2",
+        "Area":  "public",
+        "File":  "src/app/downloadapp2/page.tsx"
+    },
+    {
+        "Route":  "/explore/[slug]/[subcategory]",
+        "Area":  "public",
+        "File":  "src/app/explore/[slug]/[subcategory]/page.tsx"
+    },
+    {
+        "Route":  "/explore/[slug]",
+        "Area":  "public",
+        "File":  "src/app/explore/[slug]/page.tsx"
+    },
+    {
+        "Route":  "/explore",
+        "Area":  "public",
+        "File":  "src/app/explore/page.tsx"
+    },
+    {
+        "Route":  "/faq",
+        "Area":  "public",
+        "File":  "src/app/faq/page.tsx"
+    },
+    {
+        "Route":  "/forgot-password",
+        "Area":  "public",
+        "File":  "src/app/forgot-password/page.tsx"
+    },
+    {
+        "Route":  "/live",
+        "Area":  "public",
+        "File":  "src/app/live/page.tsx"
+    },
+    {
+        "Route":  "/notifications",
+        "Area":  "public",
+        "File":  "src/app/notifications/page.tsx"
+    },
+    {
+        "Route":  "/orders/[orderDetails]",
+        "Area":  "public",
+        "File":  "src/app/orders/[orderDetails]/page.tsx"
+    },
+    {
+        "Route":  "/orders/cancel-order/[cancelorder]",
+        "Area":  "public",
+        "File":  "src/app/orders/cancel-order/[cancelorder]/page.tsx"
+    },
+    {
+        "Route":  "/orders",
+        "Area":  "public",
+        "File":  "src/app/orders/page.tsx"
+    },
+    {
+        "Route":  "/orders/return-order/[returnorder]",
+        "Area":  "public",
+        "File":  "src/app/orders/return-order/[returnorder]/page.tsx"
+    },
+    {
+        "Route":  "/",
+        "Area":  "public",
+        "File":  "src/app/page.tsx"
+    },
+    {
+        "Route":  "/page/[slug]",
+        "Area":  "public",
+        "File":  "src/app/page/[slug]/page.tsx"
+    },
+    {
+        "Route":  "/products/[slug]",
+        "Area":  "public",
+        "File":  "src/app/products/[slug]/page.tsx"
+    },
+    {
+        "Route":  "/profile",
+        "Area":  "public",
+        "File":  "src/app/profile/page.tsx"
+    },
+    {
+        "Route":  "/search",
+        "Area":  "public",
+        "File":  "src/app/search/page.tsx"
+    },
+    {
+        "Route":  "/seller/catalogue",
+        "Area":  "seller",
+        "File":  "src/app/seller/catalogue/page.tsx"
+    },
+    {
+        "Route":  "/seller/create-pickup-location",
+        "Area":  "seller",
+        "File":  "src/app/seller/create-pickup-location/page.tsx"
+    },
+    {
+        "Route":  "/seller/create-product",
+        "Area":  "seller",
+        "File":  "src/app/seller/create-product/page.tsx"
+    },
+    {
+        "Route":  "/seller/dashboard",
+        "Area":  "seller",
+        "File":  "src/app/seller/dashboard/page.tsx"
+    },
+    {
+        "Route":  "/seller/live",
+        "Area":  "seller",
+        "File":  "src/app/seller/live/page.tsx"
+    },
+    {
+        "Route":  "/seller/my-orders/[orderid]",
+        "Area":  "seller",
+        "File":  "src/app/seller/my-orders/[orderid]/page.tsx"
+    },
+    {
+        "Route":  "/seller/my-orders/cancel-order/[cancelorder]",
+        "Area":  "seller",
+        "File":  "src/app/seller/my-orders/cancel-order/[cancelorder]/page.tsx"
+    },
+    {
+        "Route":  "/seller/my-orders",
+        "Area":  "seller",
+        "File":  "src/app/seller/my-orders/page.tsx"
+    },
+    {
+        "Route":  "/seller/my-orders/process-order/[processorder]",
+        "Area":  "seller",
+        "File":  "src/app/seller/my-orders/process-order/[processorder]/page.tsx"
+    },
+    {
+        "Route":  "/seller/my-wallet",
+        "Area":  "seller",
+        "File":  "src/app/seller/my-wallet/page.tsx"
+    },
+    {
+        "Route":  "/seller/reels/[id]",
+        "Area":  "seller",
+        "File":  "src/app/seller/reels/[id]/page.tsx"
+    },
+    {
+        "Route":  "/seller/reels",
+        "Area":  "seller",
+        "File":  "src/app/seller/reels/page.tsx"
+    },
+    {
+        "Route":  "/seller/store-front",
+        "Area":  "seller",
+        "File":  "src/app/seller/store-front/page.tsx"
+    },
+    {
+        "Route":  "/sellerprofile/[sellerid]",
+        "Area":  "seller",
+        "File":  "src/app/sellerprofile/[sellerid]/page.tsx"
+    },
+    {
+        "Route":  "/seller-registration",
+        "Area":  "seller",
+        "File":  "src/app/seller-registration/page.tsx"
+    },
+    {
+        "Route":  "/sign-in",
+        "Area":  "public",
+        "File":  "src/app/sign-in/page.tsx"
+    },
+    {
+        "Route":  "/sign-up",
+        "Area":  "public",
+        "File":  "src/app/sign-up/page.tsx"
+    }
+]
